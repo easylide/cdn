@@ -1,1 +1,11 @@
-﻿{}
+{
+  "type_download_resources_3": {},
+  "download_size_without_confirm": 102400,
+  "is_enabled_recovery": false,
+  "is_enabled_check_resources": false,
+  "candidate_versions": {},
+  "download_speed_limit": 524288,
+  "download_timeout": 1200000,
+  "connection_timeout": 15000,
+  "ab_test": {}
+}
