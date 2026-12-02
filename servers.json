@@ -1,15 +1,17 @@
 [
   {
-    "id": 1,
-    "name": "Moscow",
-    "color": "FFFFFF",
-    "online": 10,
-    "maxonline": 100,
     "ip": "5.182.4.101",
-    "port": 6077,
-    "firstName": "Moscow",
-    "secondName": "ONE",
-    "status": 1,
-    "x2": true
+    "port": "6077",
+    "online": "100",
+    "maxonline": "1000",
+    "color": "#FFFFFF",
+    "x2": true,
+    "x2cordx": 0.0,
+    "x2cordy": 0.0,
+    "key": "server_1",
+    "name": "SERVER 1",
+    "firstname": "SERVER",
+    "secondname": "ONE",
+    "url": "https://github.io"
   }
 ]
