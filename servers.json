@@ -1,13 +1,13 @@
 [
   {
     "id": 1,
-    "name": "Москва",
+    "name": "Moscow",
     "color": "FFFFFF",
     "online": 100,
     "maxonline": 1000,
     "ip": "5.182.4.101",
     "port": 6077,
-    "firstName": "Москва",
+    "firstName": "Moscow",
     "secondName": "ONE",
     "status": 1,
     "x2": true
