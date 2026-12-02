@@ -17,8 +17,8 @@
     "backGroundImage": "bg_cases_banner.png",
     "rightImage": "img_cases_right_image.png",
     "caseRewardsPreviewId": "21",
-    "startTime": 1770256800,
-    "endTime": 1771466400        
+    "startTime": 0,
+    "endTime": 0        
   },
     {
       "bannerId": 2,
@@ -28,8 +28,8 @@
       "backGroundImage": "bg_cases_banner.png",
       "rightImage": "img_cases_right_image_part_2.png",
       "caseRewardsPreviewId": "19",
-      "startTime": 1767837600,
-      "endTime": 1769047200
+      "startTime": 0,
+      "endTime": 0
     }
   ],
   "cases": [
